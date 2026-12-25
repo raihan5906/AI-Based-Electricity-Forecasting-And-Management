@@ -1,0 +1,58 @@
+# --- Datasets ---
+datasets/
+data/
+raw/
+*.csv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.xlsx
+*.xls
+
+# --- Processed Artifacts & Generated Outputs ---
+processed/
+outputs/
+results/
+artifacts/
+logs/
+*.png
+*.jpg
+*.jpeg
+
+# --- Trained Models & Checkpoints ---
+models/
+checkpoints/
+*.zip
+*.pt
+*.pth
+*.joblib
+*.onnx
+*.model
+best_ppo_energy_agent.zip
+
+# --- Python / Virtual Environments ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.env
+
+# --- Jupyter / IDE / OS ---
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Streamlit Local Cache ---
+.streamlit/secrets.toml
+
+# Keep small summary logs (optional)
+!processed/forecast_metrics_scaled.csv
+!processed/ppo_n_iter_results.csv

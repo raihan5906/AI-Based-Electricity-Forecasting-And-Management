@@ -1,0 +1,10 @@
+Target,Model,MAE (GW),RMSE (GW),MAE (Microgrid MW),MAE (%),R² Score,Selected Best
+Demand,Linear Regression,3.0156,4.6287,0.0243,1.52,0.9439,
+Demand,Random Forest,2.7907,4.4124,0.0224,1.41,0.949,
+Demand,XGBoost,2.2386,3.7056,0.018,1.13,0.964,★ Best
+Solar,Linear Regression,1.9901,2.781,0.016,10.34,0.986,
+Solar,Random Forest,2.7808,5.2863,0.0224,14.45,0.9494,
+Solar,XGBoost,1.1541,2.2212,0.0093,6.0,0.9911,★ Best
+Wind,Linear Regression,0.427,0.5782,0.0034,4.62,0.9901,
+Wind,Random Forest,0.4271,0.5873,0.0034,4.62,0.9898,
+Wind,XGBoost,0.4088,0.5534,0.0033,4.42,0.9909,★ Best
